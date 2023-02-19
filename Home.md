@@ -3,6 +3,12 @@ Welcome to the HMPowerMeterLCD wiki!
 ## Anzeige
 * Start Seite   
   ![dislay-default](https://user-images.githubusercontent.com/125143549/219975773-666b3044-82fb-4365-9f0b-a68a079c9b23.jpg)
+* Menü 1  
+  ![display-menu1](https://user-images.githubusercontent.com/125143549/219980392-e628adf0-16aa-419c-898e-da33a6bac465.jpg)  
+  * **set counter1/2:** Zählerwert einstellen  
+  * **save counters:** Zählerstand im EEPROM speichern (z.B. vor einem Batteriewechsel)  
+  * **start pairing:** erste Verbindung mit der CCU herstellen  
+  * **reset device:** auf den Werkszustand zurücksetzen  
 <!-- end list -->
 ## Bedienung
 Um das HMPowerMeterLCD zu bedienen reicht eine einzige Taste. Es wird zwischen kurzen und langen Tastendrücken unterschieden. Abhängig von der gerade angezeigten Seite werden folgende Aktionen ausgeführt:
