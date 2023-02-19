@@ -1,0 +1,28 @@
+Welcome to the HMPowerMeterLCD wiki!
+
+## Anzeige
+* Start Seite   
+  ![dislay-default](https://user-images.githubusercontent.com/125143549/219975773-666b3044-82fb-4365-9f0b-a68a079c9b23.jpg)
+<!-- end list -->
+## Bedienung
+Um das HMPowerMeterLCD zu bedienen reicht eine einzige Taste. Es wird zwischen kurzen und langen Tastendrücken unterschieden. Abhängig von der gerade angezeigten Seite werden folgende Aktionen ausgeführt:
+* Start Seite
+  * **kurz**: Display Licht an/aus
+  * **lang**: erste Menü Seite anzeigen
+* Menü Seite
+  * **kurz**: nächsten Menüpunkt auswählen
+  * **lang**: Menüpunkt ausführen
+* Edit Seite
+  * **kurz**: zur nächsten Position/Menüpunkt wechseln
+  * **lang**: in den Eingabemodus wechseln/Menüpunkt ausführen
+* Eingabe Modus
+  * **kurz**: ausgewählte Zählerstelle um eins erhöhen
+  * **lang**: Zählerstelle speichern
+<!-- end list -->
+Displaysymbole
+  * Pfeil ![menu-marker-left](https://user-images.githubusercontent.com/125143549/219973757-cda74702-71c6-4fff-a0ec-58da38b40f05.jpg) :
+    Zeigt auf den ausgewählten Menüeintrag
+  * Stift ![menu-marker-edit](https://user-images.githubusercontent.com/125143549/219974084-2e2cf80f-0c86-4247-bd48-ff5c32949630.jpg) :
+    Die ausgewählte Stelle ist im Eingabe Modus
+<!-- end list -->
+
